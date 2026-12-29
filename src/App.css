@@ -1,0 +1,43 @@
+
+body {
+  background-color: #f4f7fc;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard {
+  min-height: 100vh;
+}
+
+.navbar {
+  background-color: #0d47a1 !important;
+}
+
+.navbar-brand {
+  font-size: 22px;
+}
+
+.card {
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-body {
+  padding: 25px;
+}
+
+h2, h4, h5 {
+  color: #24344d;
+}
+
+.table {
+  vertical-align: middle;
+}
+
+.alert {
+  border-radius: 8px;
+}
